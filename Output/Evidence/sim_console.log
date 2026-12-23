@@ -1,0 +1,23 @@
+# run 1000ns
+[PRACTICE-T01] time=16ns rst=0 en=0 a=0 b=0 | expected=0 observed=0 |    MATCH
+[PRACTICE-T02] time=26ns rst=0 en=0 a=0 b=1 | expected=0 observed=0 |    MATCH
+[PRACTICE-T03] time=36ns rst=0 en=0 a=1 b=0 | expected=0 observed=0 |    MATCH
+[PRACTICE-T04] time=46ns rst=0 en=0 a=1 b=1 | expected=0 observed=0 |    MATCH
+[PRACTICE-T05] time=56ns rst=0 en=1 a=0 b=0 | expected=0 observed=0 |    MATCH
+[PRACTICE-T06] time=66ns rst=0 en=1 a=0 b=1 | expected=0 observed=0 |    MATCH
+[PRACTICE-T07] time=76ns rst=0 en=1 a=1 b=0 | expected=0 observed=0 |    MATCH
+[PRACTICE-T08] time=86ns rst=0 en=1 a=1 b=1 | expected=1 observed=1 |    MATCH
+[PRACTICE-T09] time=96ns rst=1 en=0 a=0 b=0 | expected=0 observed=0 |    MATCH
+[PRACTICE-T10] time=106ns rst=1 en=0 a=0 b=1 | expected=0 observed=0 |    MATCH
+[PRACTICE-T11] time=116ns rst=1 en=0 a=1 b=0 | expected=0 observed=0 |    MATCH
+[PRACTICE-T12] time=126ns rst=1 en=0 a=1 b=1 | expected=0 observed=0 |    MATCH
+[PRACTICE-T13] time=136ns rst=1 en=1 a=0 b=0 | expected=0 observed=0 |    MATCH
+[PRACTICE-T14] time=146ns rst=1 en=1 a=0 b=1 | expected=0 observed=0 |    MATCH
+[PRACTICE-T15] time=156ns rst=1 en=1 a=1 b=0 | expected=0 observed=0 |    MATCH
+[PRACTICE-T16] time=166ns rst=1 en=1 a=1 b=1 | expected=0 observed=0 |    MATCH
+[VAL-T01] time=176ns rst=0 en=1 a=1 b=1 | expected=1 observed=1 |    MATCH
+[VAL-T02] time=186ns rst=0 en=1 a=x b=1 | expected=x observed=x |    MATCH
+[VAL-T03] time=196ns rst=1 en=1 a=1 b=1 | expected=1 observed=0 | MISMATCH
+$finish called at time : 206 ns : File "C:/Users/HP/OneDrive/Desktop/swynex-task01-specify-logic/Work/tb_digital_controller.v" Line 76
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_digital_controller_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
